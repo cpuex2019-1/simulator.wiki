@@ -11,30 +11,30 @@
 ### Register addressing
 rd,rs,rt: `\$([0-9]|[1-2][0-9]|3[0-1])`
 
-Example: add $3,$4,$5
+Example: `add $3,$4,$5`
 
 ### Immediate Addressing
 immediate: `[+-]?[1-9][0-9]*`
 
-Example: addi $3,$4,10
+Example: `addi $3,$4,10`
 
 
 ### Base-offset Addressing
 offset(base): `[+-]?[0-9]+\$([0-9]|[1-2][0-9]|3[0-1])`
 
-Example: lw $15,16($12)
+Example: `lw $15,16($12)`
 
 ### PC-relative addressing
 immediate だがラベルとして文字列で表す: `([A-Za-z][\w.]*)`
 
-Example: beq $0,$3,Label
+Example: `beq $0,$3,Label`
 
 ### Register Direct Addressing
-Example: jr $31
+Example: `jr $31`
 
 ### Pseudo-direct Addressing
 address だがラベルとして文字列で表す: `([A-Za-z][\w.]*)`
-Example: j Label
+Example: `j Label`
 
 ## 命令ごとの記法例
 ### Arithmetric & Logic
