@@ -13,7 +13,6 @@ rd,rs,rt: `\$([0-9]|[1-2][0-9]|3[0-1])`
 
 Example: add $3,$4,$5
 
-
 ### Immediate Addressing
 immediate: `[+-]?[1-9][0-9]*`
 
@@ -24,7 +23,6 @@ Example: addi $3,$4,10
 offset(base): `[+-]?[0-9]+\$([0-9]|[1-2][0-9]|3[0-1])`
 
 Example: lw $15,16($12)
-
 
 ### PC-relative addressing
 immediate だがラベルとして文字列で表す: `([A-Za-z][\w.]*)`
@@ -38,12 +36,50 @@ Example: jr $31
 address だがラベルとして文字列で表す: `([A-Za-z][\w.]*)`
 Example: j Label
 
-## 記法
-* レジスタ：\$([0-9]|[1-2][0-9]|3[0-1])
-* 即値: [+-]?[1-9][0-9]*
-* ベース相対：[+-]?[0-9]+\$([0-9]|[1-2][0-9]|3[0-1])
-* コメント(#)に対応
-* コードはタブ区切りでもスペース区切りでも実行可能。余分な空白が合っても良い。
+## 命令ごとの記法例
+### Arithmetric & Logic
+| Instruction | ex |
+|:-:|:-:|
+| ADD rd, rs, rt | add $1 $1 $2 |
+| ADDI rd, rs, immediate | add $1 $1 5 |
+| SUB rd, rs, rt | sub $3 $1 $2 |
+| MUL rd, rs, rt | mul $3 $1 $2 |
+| DIV rd, rs, rt | div $3 $1 $2 |
+| ... | ... |
+| SRA rd, rs, sb | sra $3 $1 3 |
+| SRL rd, rs, sb | srl $3 $1 2 |
+| SRA rd, rs, sb | sra $3 $1 2 |
+
+### Data Move
+| Instruction | ex |
+|:-:|:-:|
+| LW rd, offset(base) | lw $15,16($12) |
+| LB rd, offset(base) | lb $15,0($12) |
+| SW rd, offset(base) | sw $15,-16($12) |
+| SB rd, offset(base) | sb $15,+4($12) |
+| MOV rd, rs | mov(move) $2 $5 |
+
+### Branch
+| Instruction | ex |
+|:-:|:-:|
+| BC offset | bc lavel |
+| BEQ rs rt offset | beq $2 $5 lavel |
+| BNE rs rt offset | bne $2 $5 lavel |
+| J address | j lavel |
+| JR rs | jr $31 |
+|JAL address| jal lavel|
+|JAL rd, rs | jal $2 $5|
+
+### Other
+| Instruction | ex |
+|:-:|:-:|
+|NOP | nop|
+|OUT rs| out $3|
+
+
+
+
+### 
 
 ## 注意
 * レイトレなどの実行時間が大きくなりそうなものは、ログレベルをWARNにすること
