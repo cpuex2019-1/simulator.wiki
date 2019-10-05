@@ -18,8 +18,11 @@
 * ゼロレジスタは現在のところ書き込み可能
 
 ## 性能
-test/fib.s において計算した、fib(30)の計算速度と実行命令数
+`./mipsim test/fib.s` によって計算した、fib(30)の計算速度と実行命令数
 ```
+ >> l
+select log level (warn < info < debug < trace) : warn
+
  >> a
 time 9678.945000 [ms]
 43080592 instructions
