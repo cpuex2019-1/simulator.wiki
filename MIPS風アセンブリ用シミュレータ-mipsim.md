@@ -15,7 +15,18 @@
 * レイトレなどの実行時間が大きくなりそうなものは、ログレベルをWARNにすること
 * ゼロレジスタは現在のところ書き込み可能
 
+## 性能
+test/fib.s において計算した、fib(30)の計算速度と実行命令数
+```
+time 9678.945000 [ms]
+43080592 instructions
 
+program end!
+
+ >> r
+which register? ( input 0~31 or a (all) ) : 2
+register: $ 2	int:   832040	hex(16):   cb228	binary:00000000000011001011001000101000
+```
 
 # version 
 ## 3.0
