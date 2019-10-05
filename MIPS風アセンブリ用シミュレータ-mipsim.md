@@ -40,35 +40,35 @@ Example: j Label
 ### Arithmetric & Logic
 | Instruction | ex |
 |:-:|:-:|
-| ADD rd, rs, rt | add $1 $1 $2 |
-| ADDI rd, rs, immediate | add $1 $1 5 |
-| SUB rd, rs, rt | sub $3 $1 $2 |
-| MUL rd, rs, rt | mul $3 $1 $2 |
-| DIV rd, rs, rt | div $3 $1 $2 |
+| ADD rd, rs, rt | add $1, $1, $2 |
+| ADDI rd, rs, immediate | add $1, $1, 5 |
+| SUB rd, rs, rt | sub $3, $1, $2 |
+| MUL rd, rs, rt | mul $3, $1, $2 |
+| DIV rd, rs, rt | div $3, $1, $2 |
 | ... | ... |
-| SRA rd, rs, sb | sra $3 $1 3 |
-| SRL rd, rs, sb | srl $3 $1 2 |
-| SRA rd, rs, sb | sra $3 $1 2 |
+| SRA rd, rs, sb | sra $3, $1, 3 |
+| SRL rd, rs, sb | srl $3, $1, 2 |
+| SRA rd, rs, sb | sra $3, $1, 2 |
 
 ### Data Move
 | Instruction | ex |
 |:-:|:-:|
-| LW rd, offset(base) | lw $15,16($12) |
-| LB rd, offset(base) | lb $15,0($12) |
-| SW rd, offset(base) | sw $15,-16($12) |
-| SB rd, offset(base) | sb $15,+4($12) |
-| MOV rd, rs | mov(move) $2 $5 |
+| LW rd, offset(base) | lw $15, 16($12) |
+| LB rd, offset(base) | lb $15, 0($12) |
+| SW rd, offset(base) | sw $15, -16($12) |
+| SB rd, offset(base) | sb $15, +4($12) |
+| MOV rd, rs | mov(move) $2, $5 |
 
 ### Branch
 | Instruction | ex |
 |:-:|:-:|
 | BC offset | bc lavel |
-| BEQ rs rt offset | beq $2 $5 lavel |
-| BNE rs rt offset | bne $2 $5 lavel |
+| BEQ rs rt offset | beq $2, $5, lavel |
+| BNE rs rt offset | bne $2, $5, lavel |
 | J address | j lavel |
 | JR rs | jr $31 |
 |JAL address| jal lavel|
-|JAL rd, rs | jal $2 $5|
+|JAL rd, rs | jal $2, $5|
 
 ### Other
 | Instruction | ex |
