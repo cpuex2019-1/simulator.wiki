@@ -9,18 +9,18 @@ NIKUJAGAのアセンブリコードを逐次実行するシミュレーター
 ## アドレッシングモード
 正規表現のチェック: [debuggex](https://www.debuggex.com)
 ### Register addressing
-rd,rs,rt: `\$([0-9]|[1-2][0-9]|3[0-1])`
+rd,rs,rt: `\$(3[0-1]|[1-2][0-9]|[0-9])`
 
 Example: `add $3,$4,$5`
 
 ### Immediate Addressing
-immediate: `[+-]?(0|[1-9][0-9]*)`
+immediate: `([+-]?)(0|[1-9][0-9]*)`
 
 Example: `addi $3,$4,10`
 
 
 ### Base-offset Addressing
-offset(base): `[+-]?(0|[1-9][0-9]*)\$([0-9]|[1-2][0-9]|3[0-1])`
+offset(base): `([+-]?)(0|[1-9][0-9]*)\(\$(3[0-1]|[1-2][0-9]|[0-9])\)`
 
 Example: `lw $15,16($12)`
 
