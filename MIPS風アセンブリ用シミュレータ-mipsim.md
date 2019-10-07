@@ -14,7 +14,7 @@ rd,rs,rt: `\$([0-9]|[1-2][0-9]|3[0-1])`
 Example: `add $3,$4,$5`
 
 ### Immediate Addressing
-immediate: `[+-]?[1-9][0-9]*`
+immediate: `[+-]?([0-9]|[1-9][0-9]*)`
 
 Example: `addi $3,$4,10`
 
@@ -34,6 +34,7 @@ Example: `jr $31`
 
 ### Pseudo-direct Addressing
 address だがラベルとして文字列で表す: `([A-Za-z][\w.]*)`
+
 Example: `j Label`
 
 ## 命令ごとの記法例
