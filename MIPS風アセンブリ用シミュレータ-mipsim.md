@@ -25,7 +25,7 @@ offset(base): `[+-]?[0-9]+\$([0-9]|[1-2][0-9]|3[0-1])`
 Example: `lw $15,16($12)`
 
 ### PC-relative addressing
-immediate だがラベルとして文字列で表す: `([A-Za-z][\w.]*)`
+immediate だがラベルとして文字列で表す: `([A-Za-z][\w\.]*)`
 
 Example: `beq $0,$3,Label`
 
@@ -33,7 +33,7 @@ Example: `beq $0,$3,Label`
 Example: `jr $31`
 
 ### Pseudo-direct Addressing
-address だがラベルとして文字列で表す: `([A-Za-z][\w.]*)`
+address だがラベルとして文字列で表す: `([A-Za-z][\w\.]*)`
 
 Example: `j Label`
 
