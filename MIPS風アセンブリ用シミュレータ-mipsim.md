@@ -47,9 +47,12 @@ Example: `j Label`
 | MUL rd, rs, rt | mul $3, $1, $2 |
 | DIV rd, rs, rt | div $3, $1, $2 |
 | ... | ... |
-| SRA rd, rs, sb | sra $3, $1, 3 |
-| SRL rd, rs, sb | srl $3, $1, 2 |
-| SRA rd, rs, sb | sra $3, $1, 2 |
+| SRAI rd, rs, sb | srai $3, $1, 3 |
+| SRLI rd, rs, sb | srli $3, $1, 2 |
+| SRAI rd, rs, sb | srai $3, $1, 2 |
+| SRA rd, rs, rt | sra $3, $1, $3 |
+| SRL rd, rs, rt | srl $3, $1, $2 |
+| SRA rd, rs, rt | sra $3, $1, $2 |
 
 ### Data Move
 | Instruction | ex |
