@@ -14,7 +14,7 @@ rd,rs,rt: `\$([0-9]|[1-2][0-9]|3[0-1])`
 Example: `add $3,$4,$5`
 
 ### Immediate Addressing
-immediate: `[+-]?(0|[1-9][0-9]*)`
+immediate: `[+-]?(0|[1-9][0-9]*)+\$([0-9]|[1-2][0-9]|3[0-1])`
 
 Example: `addi $3,$4,10`
 
