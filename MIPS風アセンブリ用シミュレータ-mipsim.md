@@ -3,7 +3,7 @@
 
 NIKUJAGAのアセンブリコードを逐次実行するシミュレーター
 
-[命令セット](https://github.com/cpuex2019-1/core/wiki)
+命令セット:[Specification of NIKUJAGA Architecture](https://github.com/cpuex2019-1/core/wiki)
 
 # 仕様
 ## アドレッシングモード
