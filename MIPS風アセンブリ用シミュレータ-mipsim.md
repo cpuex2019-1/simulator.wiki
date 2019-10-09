@@ -14,7 +14,7 @@ rd,rs,rt: `\$(3[0-1]|[1-2][0-9]|[0-9])`
 Example: `add $3,$4,$5`
 
 ### Immediate Addressing
-immediate: `([+-]?)(0|[1-9][0-9]*)`
+immediate: `([+-]?)(0|[1-9][0-9]*)` or `ha(label)`(上位16bit) or `lo(label)`(下位16bit)
 
 Example: `addi $3,$4,10`
 
@@ -107,6 +107,9 @@ register: $ 2	int:   832040	hex(16):   cb228	binary:0000000000001100101100100010
 ```
 
 # version 
+## 5.0
+* 即値を`ha(label)`や`lo(label)`で指定可能に
+
 ## 4.2
 * 命令メモリ風に出力を変更
 * out命令に対応（１行ずつ`.out`に出力される）
