@@ -107,6 +107,9 @@ register: $ 2	int:   832040	hex(16):   cb228	binary:0000000000001100101100100010
 ```
 
 # version 
+## 5.1
+* 即値のビット演算を sign_extend から zero_extend へ修正
+
 ## 5.0
 * 即値を`ha(label)`や`lo(label)`で指定可能に
 
