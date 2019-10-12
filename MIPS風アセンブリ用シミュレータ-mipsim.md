@@ -5,6 +5,8 @@ NIKUJAGAのアセンブリコードを逐次実行するシミュレーター
 
 命令セット: [Specification of NIKUJAGA Architecture](https://github.com/cpuex2019-1/core/wiki)
 
+アセンブラ: [assembler(ONABE)](https://github.com/cpuex2019-1/assembler)
+
 # 仕様
 ## アドレッシングモード
 正規表現のチェック: [debuggex](https://www.debuggex.com)
