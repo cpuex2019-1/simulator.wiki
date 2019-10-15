@@ -18,6 +18,10 @@ Example: `add $3,$4,$5`
 ### Immediate Addressing
 immediate: `([+-]?)(0|[1-9][0-9]*)` or `ha(label)`(上位16bit) or `lo(label)`(下位16bit)
 
+算術演算は符号付きで解釈するので、-2^15 ~ 2^15-1 まで
+
+論理演算は符号付きで解釈するので、0 ~ 2^16 まで
+
 Example: `addi $3,$4,10`
 
 
