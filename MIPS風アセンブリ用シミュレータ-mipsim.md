@@ -109,7 +109,7 @@ time 594469.519000 [ms]
 43519205675 instructions
 ```
 
-version8.0以前
+version8.0以前のfib(30)
 ```
 time 9678.945000 [ms]
 43080592 instructions
