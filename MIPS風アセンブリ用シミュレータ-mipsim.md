@@ -99,18 +99,20 @@ Example: `j Label`
 ## 性能
 `./mipsim test/fib.s` によって計算した、fib(30)の計算速度と実行命令数
 ```
- >> l
-select log level (warn < info < debug < trace) : warn
+time 565.368000 [ms]
+43080592 instructions
+```
 
- >> a
+`./mipsim test/raytrace.s`によって計算したコンテスト画像
+```
+time 594469.519000 [ms]
+43519205675 instructions
+```
+
+version8.0以前
+```
 time 9678.945000 [ms]
 43080592 instructions
-
-program end!
-
- >> r
-which register? ( input 0~31 or a (all) ) : 2
-register: $ 2	int:   832040	hex(16):   cb228	binary:00000000000011001011001000101000
 ```
 
 # version 
