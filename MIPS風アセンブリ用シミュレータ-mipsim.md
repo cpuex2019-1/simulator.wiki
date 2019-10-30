@@ -99,14 +99,14 @@ Example: `j Label`
 ## 性能
 `./mipsim test/fib.s` によって計算した、fib(30)の計算速度と実行命令数
 ```
-time 565.368000 [ms]
+time 294.797000 [ms]
 43080592 instructions
 ```
 
 `./mipsim test/raytrace.s`によって計算したコンテスト画像
 ```
-time 594469.519000 [ms]
-43519205675 instructions
+time 482052.849000 [ms]
+58678520569 instructions
 ```
 
 version8.0以前のfib(30)
@@ -116,12 +116,37 @@ time 9678.945000 [ms]
 ```
 
 # version 
+## 9.3
+* コード整形
+* 若干の高速化
+```
+time 482052.849000 [ms]
+58678520569 instructions
+```
+
+## 9.2
+* 約1.5倍の高速化
+```
+time 528076.787000 [ms]
+58678520569 instructions
+```
 
 ## 9.1
 * メモリリークを解消
 
 ## 9.0
 * 内部で機械語に変換して高速化
+`./mipsim test/fib.s` によって計算した、fib(30)の計算速度と実行命令数
+```
+time 565.368000 [ms]
+43080592 instructions
+```
+
+`./mipsim test/raytrace.s`によって計算したコンテスト画像
+```
+time 594469.519000 [ms]
+43519205675 instructions
+```
 
 ## 8.0
 * プロンプトを表示せずに全実行するmipsim-allを作成
