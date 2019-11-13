@@ -52,7 +52,7 @@ Example: `j Label`
 | ADDI rd, rs, immediate | add $1, $0, ha(label)|
 | SUB rd, rs, rt | sub $3, $1, $2 |
 | MUL rd, rs, rt | mul $3, $1, $2 |
-| DIV rd, rs, rt | div $3, $1, $2 |
+| DIV10 rd, rs | div $3, $1|
 | ... | ... |
 | SRAI rd, rs, sb | srai $3, $1, 3 |
 | SRLI rd, rs, sb | srli $3, $1, 2 |
