@@ -99,5 +99,8 @@ Example: `j Label`
 
 
 # version 
+## 0.2
+* ITOF, SIN, COS, ATAN, FABS, FLOOR, FTOI 命令に対応
+
 ## 0.1
 * div10命令に対応
