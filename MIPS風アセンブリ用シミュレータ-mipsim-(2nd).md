@@ -99,6 +99,10 @@ Example: `j Label`
 
 
 # version 
+## 1.0
+* 2ndの仕様に対応
+* 統計機能の増強
+
 ## 0.2
 * ITOF, SIN, COS, ATAN, FABS, FLOOR, FTOI 命令に対応
 
